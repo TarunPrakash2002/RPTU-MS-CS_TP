@@ -1,0 +1,21 @@
+{
+  "pair_id": "tarun-prakash-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Understanding Deep Learning Requires Rethinking Generalization",
+    "authors": "Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, Oriol Vinyals",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1611.03530"
+  },
+  "paper_b": {
+    "title": "A Closer Look at Memorization in Deep Networks",
+    "authors": "Devansh Arpit, Stanisław Jastrzębski, Nicolas Ballas, David Krueger, Emmanuel Bengio, Maxinder S. Kanwal, Tegan Maharaj, Asja Fischer, Aaron Courville, Yoshua Bengio, Simon Lacoste-Julien",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1706.05394"
+  },
+  "conflicting_claim": "Deep neural networks primarily rely on brute-force memorization rather than learning generalizable structure, undermining standard generalization accounts.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 2 & Section 3 (e.g., experiments on CIFAR-10 and ImageNet with randomized labels and random pixels): Shows deep networks can fit random labels with zero training error while generalizing poorly, arguing classical complexity/regularization notions do not explain generalization.",
+  "evidence_b": "Sections 3–5 (learning dynamics and memorization vs. generalization experiments on real vs. corrupted/random labels): Shows that on real data with true labels, deep networks prioritize learning simple, shared patterns early in training before memorizing noisy or random examples, indicating that conclusions drawn from random-label memorization do not capture standard learning on real data.",
+  "explanation": "While Zhang et al. emphasize that deep networks can memorize arbitrary/random labels to challenge traditional generalization views, Arpit et al. show that learning behavior differs markedly between real structured labels and random/corrupted labels. On real data, networks learn generalizable patterns first rather than defaulting to pure memorization."
+}

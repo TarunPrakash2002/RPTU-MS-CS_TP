@@ -1,0 +1,21 @@
+{
+  "pair_id": "tarun-prakash-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": "Diederik P. Kingma, Jimmy Ba",
+    "year": 2015,
+    "doi_or_url": "https://arxiv.org/abs/1412.6980"
+  },
+  "paper_b": {
+    "title": "On the Convergence of Adam and Beyond",
+    "authors": "Sashank J. Reddi, Satyen Kale, Sanjiv Kumar",
+    "year": 2018,
+    "doi_or_url": "https://arxiv.org/abs/1904.09237"
+  },
+  "conflicting_claim": "Adam has a guaranteed convergence property in convex online optimization settings.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 2 / Theorem 4.1: Proves a regret bound for Adam in the convex optimization framework under non-increasing step sizes and diminishing momentum schedule.",
+  "evidence_b": "Section 3, Theorem 4 & Example 1: Identifies a mistake in the proof of Theorem 4.1 regarding non-increasing step sizes and constructs a simple stochastic optimization problem where Adam fails to converge to the optimal solution for any constant or decaying step size.",
+  "explanation": "Kingma and Ba prove a convergence guarantee for Adam in convex online settings, whereas Reddi et al. expose an error in that convergence proof and demonstrate concrete counterexamples where Adam does not converge to the optimal policy. They address this by introducing AMSGrad with a non-increasing effective step size."
+}

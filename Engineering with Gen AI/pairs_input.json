@@ -1,0 +1,41 @@
+[
+  {
+    "pair_id": "tarun-prakash-pair1",
+    "paper_a": {
+      "title": "Adam: A Method for Stochastic Optimization",
+      "year": 2015
+    },
+    "paper_b": {
+      "title": "On the Convergence of Adam and Beyond",
+      "year": 2018
+    },
+    "text_a": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of the gradients, and is well suited for problems that are large in terms of data and/or parameters. The method is also appropriate for non-stationary objectives and problems with very noisy and/or sparse gradients. The hyper-parameters have intuitive interpretations and typically require little tuning. We analyze the theoretical convergence properties of the algorithm and provide a regret bound on the convergence rate that is comparable to the best known results under the online convex optimization setting. Empirical results demonstrate that Adam works well in practice and compares favorably to other stochastic optimization methods.",
+    "text_b": "Several recently proposed stochastic optimization methods that dynamically adjust the learning rate, such as Adam, have become popular for training deep neural networks. While these methods have been shown to achieve fast training error, it has been observed that in some instances they generalize poorly and fail to converge to an optimal solution even in simple settings. In this paper, we provide a rigorous analysis of why these methods can fail to converge. In particular, we pinpoint that the problem lies in the exponential moving average update of past squared gradients, which leads to a non-monotonic step size that can effectively increase with time. We then propose new variants of Adam with long-term memory of past gradients that provably overcome this issue and have better convergence guarantees. Experimental results show that the proposed variants improve upon Adam in practice."
+  },
+  {
+    "pair_id": "tarun-prakash-pair2",
+    "paper_a": {
+      "title": "Understanding Deep Learning Requires Rethinking Generalization",
+      "year": 2017
+    },
+    "paper_b": {
+      "title": "A Closer Look at Memorization in Deep Networks",
+      "year": 2017
+    },
+    "text_a": "Despite a large size that enables it to brilliantly memorize the training data, convolutional neural networks often generalize well in practice. Even though standard regularization techniques are either unnecessary or by themselves insufficient to control generalization error, these networks seem to represent simple functions well. Here we take a closer look at generalization of deep networks. We show through experiments that the traditional notions of complexity and capacity are not sufficient to explain generalization in deep neural networks. We demonstrate that deep neural networks easily fit a random labeling of the training data. This phenomenon is qualitatively unaffected by explicit regularization, and we show that even explicit regularizers may improve generalization performance, they are neither necessary nor by themselves sufficient for controlling generalization error.",
+    "text_b": "Deep neural networks have achieved remarkable success on a wide range of tasks, yet their generalization behavior remains poorly understood. In particular, recent work has shown that deep networks can fit random labels, raising questions about whether they rely on memorization rather than learning generalizable patterns. In this paper, we investigate memorization and generalization in deep networks by comparing training dynamics on real data with true labels against data with noisy or random labels. We find that deep networks do not simply memorize training examples indiscriminately; rather, they tend to learn simple, shared patterns first before memorizing harder or noisy examples. Our findings clarify the role of memorization in deep networks and show that learning dynamics on real structured data differ substantially from memorization of random labels."
+  },
+  {
+    "pair_id": "tarun-prakash-pair3",
+    "paper_a": {
+      "title": "Scaling Laws for Neural Language Models",
+      "year": 2020
+    },
+    "paper_b": {
+      "title": "Training Compute-Optimal Large Language Models",
+      "year": 2022
+    },
+    "text_a": "We study empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude. While within a given compute budget our results show some dependence on other hyperparameters, such as batch size or learning rate, we find a simple relationship between optimal model size and the compute budget. Our results strongly suggest that larger models should be trained on proportionally less data as compute increases, as larger models are significantly more sample-efficient.",
+    "text_b": "We investigate the optimal model size and number of training tokens for training a transformer language model under a given compute budget. By evaluating over 400 language models ranging from 70 million to over 16 billion parameters on massive datasets, we find that current large language models are significantly undertrained, a consequence of the scaling laws previously proposed. We establish new scaling laws that predict that for a given compute budget, the model size and the number of training tokens should be scaled in equal proportions. We test this hypothesis by training a new model, Chinchilla, which uses the same compute budget as Gopher but has 70B parameters and 4x more data, and show that Chinchilla uniformly and significantly outperforms Gopher across a large range of downstream evaluation tasks."
+  }
+]

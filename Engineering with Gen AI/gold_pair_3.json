@@ -1,0 +1,21 @@
+{
+  "pair_id": "tarun-prakash-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van den Driessche, Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. Rae, Oriol Vinyals, Laurent Sifre",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556"
+  },
+  "conflicting_claim": "As compute budget increases, model parameter count should scale much faster than training token count.",
+  "conflict_type": "outdated_information",
+  "evidence_a": "Section 1 & Section 3 (power-law scaling with model size N, dataset size D, and compute C): Reports that performance scales smoothly as a power law and recommends allocating most additional compute to increasing model size N rather than training data D.",
+  "evidence_b": "Section 1 & Section 3 (parametric fit, isoFLOP profile, and Chinchilla experiments): Shows that earlier scaling estimates underweighted data scaling due to fixed training token/schedule choices, and finds that N and D should scale in roughly equal proportions for compute-optimal training.",
+  "explanation": "Kaplan et al. concluded that larger models should be prioritized over scaling training tokens as compute grows, whereas Hoffmann et al. provide updated scaling evidence showing that model parameters and training tokens should scale roughly equally. Consequently, many contemporary large models were undertrained relative to their parameter counts."
+}
